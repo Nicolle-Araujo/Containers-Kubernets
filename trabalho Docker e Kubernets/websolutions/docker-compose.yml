@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  nginx:
+    build:
+      context: ./nginx
+      dockerfile: Dockerfile
+    image: websolutions-nginx:1.0
+    container_name: nginx-container
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+
+  apache:
+    build:
+      context: ./apache
+      dockerfile: Dockerfile
+    image: websolutions-apache:1.0
+    container_name: apache-container
+    ports:
+      - "8081:80"
+    restart: unless-stopped

@@ -1,0 +1,10 @@
+docker build -t websolutions-apache:1.0 .
+
+
+
+
+
+
+
+
+
